@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Suhu Aiceng | AI Image Tools Master</title>
+    <meta
+      name="description"
+      content="Learn practical AI image workflows with Suhu Aiceng. Buy modern tutorials and tool packs for ChatGPT, Gemini, Grok, and CapCut."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg-overlay"></div>
+
+    <header class="topbar">
+      <p class="brand">SUHU AICENG</p>
+      <a class="mini-cta" href="#checkout">Start Learning</a>
+    </header>
+
+    <main>
+      <section class="hero reveal">
+        <p class="kicker">80s Kung-Fu Energy. Modern Learning System.</p>
+        <h1>
+          Master AI Image Tools with
+          <span>Suhu Aiceng</span>
+        </h1>
+        <p class="hero-copy">
+          Structured tutorials, practical workflows, and real production tools for creators and businesses. Learn faster, publish faster, and monetize faster.
+        </p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#services">Buy Services</a>
+          <a class="btn btn-secondary" href="#tools">Buy Tools</a>
+        </div>
+      </section>
+
+      <section class="marquee reveal">
+        <div class="track">
+          <span>ChatGPT Workflows</span>
+          <span>Gemini Strategies</span>
+          <span>Grok Prompting</span>
+          <span>CapCut Visual Pipeline</span>
+          <span>AI Image Monetization</span>
+        </div>
+      </section>
+
+      <section class="section reveal" id="services">
+        <div class="section-head">
+          <h2>Training Services</h2>
+          <p>Professional guidance, without fluff.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <h3>AI Image Mastery Bootcamp</h3>
+            <p>4-week program for prompt engineering, style consistency, and client-ready output.</p>
+            <p class="price">Rp249.000</p>
+            <button class="btn btn-primary buy-btn" data-product-id="service-bootcamp">
+              Buy This Service
+            </button>
+          </article>
+          <article class="card">
+            <h3>1-on-1 Prompt Fight Mentoring</h3>
+            <p>Private deep-dive sessions to solve your real project bottlenecks quickly.</p>
+            <p class="price">Rp399.000</p>
+            <button class="btn btn-primary buy-btn" data-product-id="service-mentor">
+              Book Mentoring
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <section class="section reveal" id="tools">
+        <div class="section-head">
+          <h2>Tools + Templates</h2>
+          <p>Ready-to-use assets for daily content production.</p>
+        </div>
+        <div class="card-grid single">
+          <article class="card accent">
+            <h3>Suhu Toolstack Bundle</h3>
+            <p>Prompt packs, automation recipes, and template kits for ChatGPT, Gemini, Grok, and CapCut.</p>
+            <p class="price">Rp179.000</p>
+            <button class="btn btn-primary buy-btn" data-product-id="tool-bundle">
+              Buy Tool Bundle
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <section class="section checkout reveal" id="checkout">
+        <div class="section-head">
+          <h2>Pay with Duitku</h2>
+          <p>Secure checkout gateway for Indonesian payments.</p>
+        </div>
+        <form id="checkout-form" class="checkout-form">
+          <label>
+            Full Name
+            <input name="name" type="text" placeholder="Your name" required />
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" placeholder="you@email.com" required />
+          </label>
+          <label>
+            Phone Number
+            <input name="phone" type="tel" placeholder="08xxxxxxxxxx" required />
+          </label>
+          <input type="hidden" name="productId" id="selectedProduct" value="service-bootcamp" />
+          <p class="helper">Choose a package above, then tap buy. You will be redirected to Duitku payment page.</p>
+        </form>
+        <p id="status" class="status" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Suhu Aiceng. All rights reserved.</p>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
